@@ -31,9 +31,9 @@ public class Menu {
 			System.out.println("==================================");
 			System.out.println("1 - Adicionar Livros              ");
 			System.out.println("2 - Listar Todos os Livros        ");
-			System.out.println("3 - Marcar Livro como Concluido   ");
-			System.out.println("4 - Listar Livros Concluidos      ");
-			System.out.println("5 - Atualizar Status de Leitura   ");
+			//System.out.println("3 - Marcar Livro como Concluido   ");
+			//System.out.println("4 - Listar Livros Concluidos      ");
+			//System.out.println("5 - Atualizar Status de Leitura   ");
 			System.out.println("6 - Excluir Livros                ");
 			System.out.println("7 - Procurar Livro por Nome       ");
 			System.out.println("0 - Sair                          ");
@@ -108,5 +108,37 @@ public class Menu {
 		System.out.println(Cores.TEXT_RESET + "\n\nPressione Enter para continuar...");
 		leia.nextLine();
 	}
+	
+	private static void adicionar() {
+		
+		System.out.println("Digite o nome do livro: ");
+		leia.skip("\\R");
+		String nome = leia.nextLine();
+		
+		System.out.println("Digite o nome do autor: ");
+		leia.skip("\\R"); 
+		String autor = leia.nextLine();
+		
+		System.out.println("Digite o status de leitura (1 - Concluido | 2 - Não Concluido | 3 - Em Andamento): ");
+		int status = leia.nextInt();
+		
+		/*switch(status) {
+		case 1 -> {
+			System.out.print("Digite o dia de termino: ");
+			int finalizado = leia.nextInt();
+			LivrosController.cadastrar(new ContaCorrente(contaController.gerarNumero(), agencia, tipo, titular, saldo, limite));
+		}
+		case 2 -> {
+			System.out.print("Digite o dia do aniversario da conta: ");
+			int aniversario = leia.nextInt();
+			leia.nextLine();
+			contaController.cadastrar(new ContaPoupanca(contaController.gerarNumero(), agencia, tipo, titular, saldo, aniversario));
+		}
+		default -> System.out.println(Cores.TEXT_RED + "Tipo de conta invalido!" + Cores.TEXT_RESET);
+		} */
+	}
+	
+	
+	
 
 }
