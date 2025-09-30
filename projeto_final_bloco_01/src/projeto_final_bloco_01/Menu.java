@@ -14,7 +14,7 @@ public class Menu {
 		while(true) {
 			System.out.println(Cores.TEXT_PURPLE + Cores.ANSI_BLACK_BACKGROUND
 					+ "==================================");
-			System.out.println("              BlibiOn             ");
+			System.out.println("              BibliOn             ");
 			System.out.println("==================================");
 			System.out.println("1 - Adicionar Livros              ");
 			System.out.println("2 - Listar Todos os Livros        ");
@@ -33,7 +33,7 @@ public class Menu {
 			opcao = leia.nextInt();
 			
 			if(opcao == 0) {
-				System.out.println("\n BlibiOn - Sua Estante dos Sonhos na Palma da Mao!");
+				System.out.println("\n BibliOn - Sua Estante dos Sonhos na Palma da Mao!");
 				sobre();
 				leia.close();
 				System.exit(0);
