@@ -1,6 +1,10 @@
 package projeto_final_bloco_01;
 
 import java.util.Scanner;
+
+import projeto_final_bloco_01.model.Concluido;
+import projeto_final_bloco_01.model.EmAndamento;
+import projeto_final_bloco_01.model.NaoConcluido;
 import projeto_final_bloco_01.util.Cores;
 
 public class Menu {
@@ -10,6 +14,15 @@ public class Menu {
 	public static void main(String[] args) {
 		
 		int opcao;
+		
+		Concluido c1 = new Concluido ("Chocolate quente as quintas-feiras", "Michiko Aoyama", 1, 16);
+		c1.visualizar();
+		
+		NaoConcluido n2 = new NaoConcluido ("Nem todo outono é igual", "Misty Wilson", 2, 5);
+		n2.visualizar();
+
+		EmAndamento l3 = new EmAndamento ("Sem controle", "Elsie Silver", 3, 98);
+		l3.visualizar();
 		
 		while(true) {
 			System.out.println(Cores.TEXT_PURPLE + Cores.ANSI_BLACK_BACKGROUND
@@ -21,9 +34,8 @@ public class Menu {
 			System.out.println("3 - Marcar Livro como Concluido   ");
 			System.out.println("4 - Listar Livros Concluidos      ");
 			System.out.println("5 - Atualizar Status de Leitura   ");
-			System.out.println("6 - Adicionar a Lista de Desejos  ");
-			System.out.println("7 - Lista de Desejos              ");
-			System.out.println("8 - Excluir Livros                ");
+			System.out.println("6 - Excluir Livros                ");
+			System.out.println("7 - Procurar Livro por Nome       ");
 			System.out.println("0 - Sair                          ");
 			System.out.println("==================================");
 			System.out.println("Digite a opcao desejada:          ");			
@@ -65,17 +77,12 @@ public class Menu {
 				keyPress();
 				break;
 			case 6:
-				System.out.println(Cores.TEXT_WHITE + "Adicionar a Lista de Desejos\n\n");
+				System.out.println(Cores.TEXT_WHITE + "Excluir Livros\n\n");
 
 				keyPress();
 				break;
 			case 7:
-				System.out.println(Cores.TEXT_WHITE + "Lista de Desejos\n\n");
-
-				keyPress();
-				break;
-			case 8:
-				System.out.println(Cores.TEXT_WHITE + "Excluir Livros\n\n");
+				System.out.println(Cores.TEXT_WHITE + "Procurar Livro por Nome\n\n");
 
 				keyPress();
 				break;
@@ -89,7 +96,7 @@ public class Menu {
 	}
 
 	public static void sobre() {
-		System.out.println("\n============================================");
+		System.out.println("\n=============================================");
 		System.out.println("Projeto Desenvolvido por:                    ");
 		System.out.println("Maria Julia Medeiros - MariaM@genstudents.org");
 		System.out.println("github.com/Maju2016                          ");
